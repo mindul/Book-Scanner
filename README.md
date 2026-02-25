@@ -99,9 +99,17 @@ nano .env  # 또는 원하는 에디터로 편집
 
 ### 5. 로컬 서버 실행
 가장 간단한 방법은 PHP 내장 서버를 사용하는 것입니다. 고해상도 이미지를 위해 업로드 제한을 늘려 실행하세요.
+
+**내 PC에서만 접속할 때:**
 ```bash
 php -d upload_max_filesize=20M -d post_max_size=25M -S localhost:8000
 ```
+
+**다른 기기(스마트폰 등)에서도 접속할 때:**
+```bash
+php -d upload_max_filesize=20M -d post_max_size=25M -S 0.0.0.0:8000
+```
+*접속 주소: `http://[내_PC_IP]:8000`*
 
 ### 6. 배포
 원격 서버 배포 시에는 다음 스크립트를 사용합니다.
