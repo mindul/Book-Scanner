@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# Logs
+app.log
+debug_log.txt
+
+# File Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Local Configurations
+book_httpd.conf
+
+# Generated files
+*.xlsx
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+vendor/
+node_modules/
